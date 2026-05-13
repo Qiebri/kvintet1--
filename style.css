@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+nav {
+    background: #16213e;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #0f3460;
+}
+
+/* ===== ОБЩИЕ КОНТЕЙНЕРЫ ===== */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* ===== ЗАГОЛОВКИ ===== */
+h1 {
+    color: #16213e;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    color: #16213e;
+    margin-bottom: 0.5rem;
+}
+
+/* ===== КАРТОЧКИ / СОВЕТЫ ===== */
+.card, .tip, .step {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Специальный блок с предупреждением */
+.warning {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+}
+
+/* ===== СЕТКА ДЛЯ ГЛАВНОЙ ===== */
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.social-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.social-card h3 {
+    margin-bottom: 1rem;
+    color: #16213e;
+}
+
+/* ===== КНОПКИ ===== */
+.btn {
+    display: inline-block;
+    background: #16213e;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0f3460;
+}
+
+/* ===== ПЛЕЙСХОЛДЕРЫ ДЛЯ СКРИНШОТОВ ===== */
+.screenshot-placeholder {
+    background: #e0e0e0;
+    border: 2px dashed #16213e;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+    color: #666;
+}
+
+/* ===== ЧЕК-ЛИСТЫ ===== */
+.checklist {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.checklist-item {
+    padding: 1rem;
+    margin: 0.5rem 0;
+    background: #f8f9fa;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checklist-item:hover {
+    background: #e9ecef;
+}
+
+.checklist-item input {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.checklist-item label {
+    flex: 1;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+/* ===== ПРОГРЕСС-БАР ===== */
+.progress {
+    margin-bottom: 1.5rem;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: #28a745;
+    height: 30px;
+    line-height: 30px;
+    color: white;
+    text-align: center;
+    width: 0%;
+    transition: 0.3s;
+}
+
+/* ===== СТАТИСТИКА ЧЕК-ЛИСТА ===== */
+.stats {
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* ===== ШАГИ ДЛЯ СТРАНИЦЫ ВОССТАНОВЛЕНИЯ ===== */
+.step-number {
+    background: #16213e;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #16213e;
+    color: white;
+    margin-top: 2rem;
+}
+
+/* ===== СПИСКИ ===== */
+ul {
+    margin-left: 1.5rem;
+}
+
+li {
+    margin: 0.5rem 0;
+}
+
+/* ===== ССЫЛКИ ===== */
+a {
+    color: #0f3460;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ДОПОЛНИТЕЛЬНО ===== */
+p {
+    line-height: 1.5;
+}
+
+.small-note {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+.caption {
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+    margin-top: 0.5rem;
+    font-weight: 500;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: 1fr;  
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.image-grid img {
+    width: 100%;
+    max-width: 800px;        
+    height: auto;
+    display: block;
+    margin: 0 auto;          
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
